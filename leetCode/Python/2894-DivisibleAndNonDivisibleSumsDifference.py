@@ -4,11 +4,7 @@
 
 class Solution:
     def differenceOfSums(self, n: int, m: int) -> int:
-        dSum, ndSum = 0, 0
-
-        for i in range(1, n + 1):
-            if i % m == 0:
-                dSum += i
-            else:
-                ndSum += i
-        return ndSum - dSum
+        total = n * (n + 1) // 2      # 1 + 2 + ... + n
+        k = n // m                    # how many multiples of m are <= n
+        div = m * k * (k + 1) // 2    # m + 2m + ... + km
+        return total - 2 * div        # (total - div) - div
