@@ -5,7 +5,7 @@
 -- valeu!!
 --
 -- Resposta ao solicitante:
--- Olá juliana. Segue abaixo o quantidade dos pedidos CRIADOS em outubro que foram cancelados. Nao temm
+-- Olá juliana. Segue abaixo o quantidade dos pedidos CRIADOS em outubro que foram cancelados. A quantidade foi 840
 
 SELECT COUNT(id)
 FROM pedidos
